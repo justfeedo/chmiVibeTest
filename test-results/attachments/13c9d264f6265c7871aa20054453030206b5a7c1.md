@@ -1,0 +1,627 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - link "Přejít na hlavní obsah" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e5]:
+    - banner [ref=e8]:
+      - link "Úvodní stránka ČHMÚ" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Úvodní stránka ČHMÚ" [ref=e12]
+      - generic [ref=e13]:
+        - generic [ref=e14]:
+          - textbox "Hledat" [ref=e15] [cursor=pointer]:
+            - /placeholder: Hledat...
+          - button "Hledat" [ref=e17] [cursor=pointer]
+        - generic [ref=e28]:
+          - generic:
+            - generic: Žádné nebezpečí
+          - link "Výstraha Výstrahy ČR" [ref=e29] [cursor=pointer]:
+            - /url: https://vystrahy-cr.chmi.cz/
+            - img "Výstraha" [ref=e31]
+            - generic [ref=e32]: Výstrahy ČR
+        - img "Zavřít menu" [ref=e34] [cursor=pointer]
+    - navigation "Nachï¿½zï¿½te se zde" [ref=e44]:
+      - list [ref=e45]:
+        - listitem [ref=e46]:
+          - generic [ref=e47]: Úvod
+    - main [ref=e50]:
+      - generic [ref=e51]:
+        - heading "Aktuální stav počasí" [level=1] [ref=e54]:
+          - paragraph [ref=e56]: Aktuální stav počasí
+        - generic [ref=e59]:
+          - list [ref=e60]:
+            - listitem [ref=e62]:
+              - link [ref=e63] [cursor=pointer]:
+                - /url: /predpoved-pocasi/dnes
+              - link "Dnes -2/11 °C úterý 3. 3." [ref=e64] [cursor=pointer]:
+                - /url: /predpoved-pocasi/dnes
+                - generic [ref=e65]:
+                  - paragraph [ref=e67]: Dnes
+                  - paragraph [ref=e69]: "-2/11 °C"
+                  - paragraph [ref=e71]: úterý 3. 3.
+            - listitem [ref=e73]:
+              - link [ref=e74] [cursor=pointer]:
+                - /url: /predpoved-pocasi/zitra
+              - link "Zítra -1/11 °C středa 4. 3." [ref=e75] [cursor=pointer]:
+                - /url: /predpoved-pocasi/zitra
+                - generic [ref=e76]:
+                  - paragraph [ref=e78]: Zítra
+                  - paragraph [ref=e80]: "-1/11 °C"
+                  - paragraph [ref=e82]: středa 4. 3.
+            - listitem [ref=e84]:
+              - link [ref=e85] [cursor=pointer]:
+                - /url: /predpoved-pocasi/pozitri
+              - link "Pozítří 0/12 °C čtvrtek 5. 3." [ref=e86] [cursor=pointer]:
+                - /url: /predpoved-pocasi/pozitri
+                - generic [ref=e87]:
+                  - paragraph [ref=e89]: Pozítří
+                  - paragraph [ref=e91]: 0/12 °C
+                  - paragraph [ref=e93]: čtvrtek 5. 3.
+            - listitem [ref=e95]:
+              - link [ref=e96] [cursor=pointer]:
+                - /url: /predpoved-pocasi/tyden
+              - link "Týden 3. 3. - 10. 3." [ref=e97] [cursor=pointer]:
+                - /url: /predpoved-pocasi/tyden
+                - generic [ref=e98]:
+                  - paragraph [ref=e100]: Týden
+                  - paragraph [ref=e102]: 3. 3. - 10. 3.
+            - listitem [ref=e104]:
+              - link [ref=e105] [cursor=pointer]:
+                - /url: /predpoved-pocasi/mesic
+              - link "Měsíční výhled počasí Dlouhodobá předpověď" [ref=e106] [cursor=pointer]:
+                - /url: /predpoved-pocasi/mesic
+                - generic [ref=e107]:
+                  - paragraph [ref=e109]: Měsíční výhled počasí
+                  - paragraph [ref=e111]: Dlouhodobá předpověď
+          - img "Posun doprava" [ref=e113] [cursor=pointer]
+          - generic [ref=e114]:
+            - text: Mohlo by Vás zajímat
+            - list [ref=e115]:
+              - listitem [ref=e117]:
+                - link [ref=e118] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/rizika
+                - link "Přehled rizik" [ref=e119] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/rizika
+                  - paragraph [ref=e122]: Přehled rizik
+        - generic [ref=e130]:
+          - img [ref=e133]
+          - generic [ref=e134]:
+            - generic [ref=e135] [cursor=pointer]:
+              - generic [ref=e136]: Úterý odpoledne 5/10/14 °C
+              - img [ref=e137]
+            - generic [ref=e138] [cursor=pointer]:
+              - generic [ref=e139]: Středa ráno 3/-2/-4 °C
+              - img [ref=e140]
+          - generic [ref=e141]:
+            - img [ref=e142]:
+              - link [disabled] [ref=e143] [cursor=pointer]:
+                - /url: /predpoved-pocasi/stredocesky-kraj/dnes
+              - link [disabled] [ref=e146] [cursor=pointer]:
+                - /url: /predpoved-pocasi/jihocesky-kraj/dnes
+              - link [disabled] [ref=e149] [cursor=pointer]:
+                - /url: /predpoved-pocasi/plzensky-kraj/dnes
+              - link [disabled] [ref=e152] [cursor=pointer]:
+                - /url: /predpoved-pocasi/jihomoravsky-kraj/dnes
+              - link [disabled] [ref=e155] [cursor=pointer]:
+                - /url: /predpoved-pocasi/kraj-vysocina/dnes
+              - link [disabled] [ref=e158] [cursor=pointer]:
+                - /url: /predpoved-pocasi/moravskoslezsky-kraj/dnes
+              - link [disabled] [ref=e161] [cursor=pointer]:
+                - /url: /predpoved-pocasi/ustecky-kraj/dnes
+              - link [disabled] [ref=e164] [cursor=pointer]:
+                - /url: /predpoved-pocasi/olomoucky-kraj/dnes
+              - link [disabled] [ref=e167] [cursor=pointer]:
+                - /url: /predpoved-pocasi/kralovehradecky-kraj/dnes
+              - link [disabled] [ref=e170] [cursor=pointer]:
+                - /url: /predpoved-pocasi/pardubicky-kraj/dnes
+              - link [disabled] [ref=e173] [cursor=pointer]:
+                - /url: /predpoved-pocasi/zlinsky-kraj/dnes
+              - link [disabled] [ref=e176] [cursor=pointer]:
+                - /url: /predpoved-pocasi/karlovarsky-kraj/dnes
+              - link [disabled] [ref=e179] [cursor=pointer]:
+                - /url: /predpoved-pocasi/liberecky-kraj/dnes
+              - link [disabled] [ref=e182] [cursor=pointer]:
+                - /url: /predpoved-pocasi/praha/dnes
+            - generic:
+              - generic:
+                - link [disabled] [ref=e186] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/praha/dnes
+                  - generic [ref=e187]:
+                    - img [ref=e189]
+                    - generic [ref=e190]: 7 °C
+                  - heading [level=4] [ref=e191]: Praha
+                - link [disabled] [ref=e193] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/jihocesky-kraj/dnes
+                  - generic [ref=e194]:
+                    - img [ref=e196]
+                    - generic [ref=e197]: 12 °C
+                  - heading [level=4] [ref=e198]: Č. Budějovice
+                - link [disabled] [ref=e200] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/pardubicky-kraj/dnes
+                  - generic [ref=e201]:
+                    - img [ref=e203]
+                    - generic [ref=e204]: 12 °C
+                  - heading [level=4] [ref=e205]: Pardubice
+                - link [disabled] [ref=e207] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/ustecky-kraj/dnes
+                  - generic [ref=e208]:
+                    - img [ref=e210]
+                    - generic [ref=e211]: 9 °C
+                  - heading [level=4] [ref=e212]: Ústí nad Labem
+                - link [disabled] [ref=e214] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/karlovarsky-kraj/dnes
+                  - generic [ref=e215]:
+                    - img [ref=e217]
+                    - generic [ref=e218]: 12 °C
+                  - heading [level=4] [ref=e219]: Karlovy Vary
+                - link [disabled] [ref=e221] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/plzensky-kraj/dnes
+                  - generic [ref=e222]:
+                    - img [ref=e224]
+                    - generic [ref=e225]: 12 °C
+                  - heading [level=4] [ref=e226]: Plzeň
+                - link [disabled] [ref=e228] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/liberecky-kraj/dnes
+                  - generic [ref=e229]:
+                    - img [ref=e231]
+                    - generic [ref=e232]: 12 °C
+                  - heading [level=4] [ref=e233]: Liberec
+                - link [disabled] [ref=e235] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/kralovehradecky-kraj/dnes
+                  - generic [ref=e236]:
+                    - img [ref=e238]
+                    - generic [ref=e239]: 12 °C
+                  - heading [level=4] [ref=e240]: Hradec Králové
+                - link [disabled] [ref=e242] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/kraj-vysocina/dnes
+                  - generic [ref=e243]:
+                    - img [ref=e245]
+                    - generic [ref=e246]: 12 °C
+                  - heading [level=4] [ref=e247]: Jihlava
+                - link [disabled] [ref=e249] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/jihomoravsky-kraj/dnes
+                  - generic [ref=e250]:
+                    - img [ref=e252]
+                    - generic [ref=e253]: 14 °C
+                  - heading [level=4] [ref=e254]: Brno
+                - link [disabled] [ref=e256] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/zlinsky-kraj/dnes
+                  - generic [ref=e257]:
+                    - img [ref=e259]
+                    - generic [ref=e260]: 14 °C
+                  - heading [level=4] [ref=e261]: Zlín
+                - link [disabled] [ref=e263] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/moravskoslezsky-kraj/dnes
+                  - generic [ref=e264]:
+                    - img [ref=e266]
+                    - generic [ref=e267]: 14 °C
+                  - heading [level=4] [ref=e268]: Ostrava
+                - link [disabled] [ref=e270] [cursor=pointer]:
+                  - /url: /predpoved-pocasi/olomoucky-kraj/dnes
+                  - generic [ref=e271]:
+                    - img [ref=e273]
+                    - generic [ref=e274]: 14 °C
+                  - heading [level=4] [ref=e275]: Olomouc
+          - textbox [disabled] [ref=e278]:
+            - /placeholder: "Vyhledat místo, město, hory,  \nvodní plochy, letiště"
+        - generic [ref=e285]:
+          - heading "Srážky podle radaru" [level=2] [ref=e286]
+          - heading "Aktuální odhad srážek z meteorologického radaru a předpověď na 60 min." [level=3] [ref=e287]
+        - generic [ref=e301]:
+          - generic [ref=e302]:
+            - button [disabled] [ref=e304] [cursor=pointer]
+            - generic [ref=e306]:
+              - generic [ref=e307]:
+                - generic [ref=e309]: út 3.3.
+                - generic [ref=e311]: Předpověď
+              - slider [disabled] [ref=e313]: "64"
+              - generic [ref=e314]:
+                - generic [ref=e316]: 8:35
+                - generic [ref=e318]: 9:00
+                - generic [ref=e320]: 9:25
+                - generic [ref=e322]: 9:50
+                - generic [ref=e324]: 10:15
+                - generic [ref=e326]: 10:40
+                - generic [ref=e328]: 11:05
+                - generic [ref=e330]: 11:30
+                - generic [ref=e332]: 11:55
+                - generic [ref=e334]: 12:20
+                - generic [ref=e336]: 12:45
+                - generic [ref=e338]: 13:10
+                - generic [ref=e340]: 13:35
+                - generic [ref=e342]: 14:00
+                - generic [ref=e344]: 14:25
+                - generic [ref=e346]: 14:50
+                - generic [ref=e348]: 15:15
+            - generic [ref=e351]: 15:40
+          - generic [ref=e352]:
+            - generic [ref=e353]:
+              - generic:
+                - generic [ref=e357]:
+                  - button [disabled] [ref=e358] [cursor=pointer]:
+                    - img [ref=e360]
+                  - button [disabled] [ref=e361] [cursor=pointer]:
+                    - img [ref=e363]
+                - button [disabled] [ref=e365] [cursor=pointer]:
+                  - img [ref=e367]
+                - button [disabled] [ref=e369] [cursor=pointer]:
+                  - img [ref=e371]
+                - button [disabled] [ref=e373] [cursor=pointer]:
+                  - img [ref=e375]
+                - button [disabled] [ref=e377] [cursor=pointer]:
+                  - img [ref=e379]
+                - generic [ref=e382]: út 3.3. 13:55
+                - generic [ref=e384]:
+                  - generic [ref=e385]: 85%
+                  - slider [disabled] [ref=e387]: "0.85"
+            - button [disabled] [ref=e390] [cursor=pointer]:
+              - generic [ref=e393]: Počasí radary
+        - img [ref=e400]
+        - generic [ref=e410]:
+          - generic [ref=e412]: Důležité
+          - link "obrázek automatizovaných stanic kvality ovzduší Úpravy nového webu 13.02.2026 Nové produkty Český hydrometeorologický ústav Důležité Kvalita ovzduší Oddělení tiskové a informační Zpětná vazba uživatelů pomáhá zlepšovat nový web Českého hydrometeorologického ústavu. Od spuštění nového webu chmi.cz jsme obdrželi téměř 2000 připomínek a dotazů, které jsou většinou velmi konstruktivní. Na jejich základě jsme již provedli několik úprav a další se připravují. Nově jsme ..." [ref=e425] [cursor=pointer]:
+            - /url: /-/o-chmu/aktuality/upravy-noveho-webu
+            - generic [ref=e426]:
+              - img "obrázek automatizovaných stanic kvality ovzduší" [ref=e429]
+              - generic [ref=e430]:
+                - heading "Úpravy nového webu" [level=3] [ref=e431]
+                - generic [ref=e433]: 13.02.2026
+                - generic [ref=e434]:
+                  - generic [ref=e435]: Nové produkty
+                  - generic [ref=e436]: Český hydrometeorologický ústav
+                  - generic [ref=e437]: Důležité
+                  - generic [ref=e438]: Kvalita ovzduší
+                  - generic [ref=e439]: Oddělení tiskové a informační
+                - paragraph [ref=e440]: Zpětná vazba uživatelů pomáhá zlepšovat nový web Českého hydrometeorologického ústavu. Od spuštění nového webu chmi.cz jsme obdrželi téměř 2000 připomínek a dotazů, které jsou většinou velmi konstruktivní. Na jejich základě jsme již provedli několik úprav a další se připravují. Nově jsme ...
+        - heading "Poslední aktuality" [level=2] [ref=e448]
+        - generic [ref=e455]:
+          - generic [ref=e456]:
+            - link "Ilustrační obrázek měřní sněhu Expediční měření sněhu v Jizerských horách a v Krkonoších 28.02.2026 Statistiky a vyhodnocení Regiony Český hydrometeorologický ústav Úsek hydrologie Úsek meteorologie a klimatologie Klimatologie Pobočka Praha Už v závěru posledního únorového týdne letos proběhlo v Jizerských horách a západních Krkonoších tradiční měření výšky a vodní hodnoty sněhu. Ve 26 sněhoměrných profilech se zde v závěru zimy měří již 28 let. Letošní naměřené hodnoty jsou výrazně podprůměrné a zásoba vody ve sněhu zde leto..." [ref=e457] [cursor=pointer]:
+              - /url: https://www.chmi.cz/-/o-chmu/aktuality/expedicni-mereni-snehu-v-jizerskych-horach-a-v-krkonosich?p_l_back_url=%2F&p_l_back_url_title=%C3%9Avod
+              - generic [ref=e459]:
+                - img "Ilustrační obrázek měřní sněhu" [ref=e462]
+                - generic [ref=e463]:
+                  - heading "Expediční měření sněhu v Jizerských horách a v Krkonoších" [level=3] [ref=e464]
+                  - generic [ref=e466]: 28.02.2026
+                  - generic [ref=e467]:
+                    - generic [ref=e468]: Statistiky a vyhodnocení
+                    - generic [ref=e469]: Regiony
+                    - generic [ref=e470]: Český hydrometeorologický ústav
+                    - generic [ref=e471]: Úsek hydrologie
+                    - generic [ref=e472]: Úsek meteorologie a klimatologie
+                    - generic [ref=e473]: Klimatologie
+                    - generic [ref=e474]: Pobočka Praha
+                  - paragraph [ref=e475]: Už v závěru posledního únorového týdne letos proběhlo v Jizerských horách a západních Krkonoších tradiční měření výšky a vodní hodnoty sněhu. Ve 26 sněhoměrných profilech se zde v závěru zimy měří již 28 let. Letošní naměřené hodnoty jsou výrazně podprůměrné a zásoba vody ve sněhu zde leto...
+            - link "ilustrační obrázek Den otevřených dveří ČHMÚ 2026 25.02.2026 Regiony Český hydrometeorologický ústav Akce pro veřejnost Oddělení tiskové a informační Zveme vás na Den otevřených dveří ČHMÚ, který se uskuteční v sobotu 21. března 2026 od 9:00 do 14:00 hodin. Navštivte naše pracoviště po celé České republice a nahlédněte do zákulisí meteorologie, klimatologie, hydrologie i monitoringu kvality ovzduší. Program je připraven pro širokou veře..." [ref=e476] [cursor=pointer]:
+              - /url: https://www.chmi.cz/-/o-chmu/aktuality/den-otevrenych-dveri-chmu-2026?p_l_back_url=%2F&p_l_back_url_title=%C3%9Avod
+              - generic [ref=e478]:
+                - img "ilustrační obrázek" [ref=e481]
+                - generic [ref=e482]:
+                  - heading "Den otevřených dveří ČHMÚ 2026" [level=3] [ref=e483]
+                  - generic [ref=e485]: 25.02.2026
+                  - generic [ref=e486]:
+                    - generic [ref=e487]: Regiony
+                    - generic [ref=e488]: Český hydrometeorologický ústav
+                    - generic [ref=e489]: Akce pro veřejnost
+                    - generic [ref=e490]: Oddělení tiskové a informační
+                  - paragraph [ref=e491]: Zveme vás na Den otevřených dveří ČHMÚ, který se uskuteční v sobotu 21. března 2026 od 9:00 do 14:00 hodin. Navštivte naše pracoviště po celé České republice a nahlédněte do zákulisí meteorologie, klimatologie, hydrologie i monitoringu kvality ovzduší. Program je připraven pro širokou veře...
+            - link "Ilustrační obrázek zpravodaje Zpravodaj ČHMÚ Ostrava 01-2026 23.02.2026 Pobočka Statistiky a vyhodnocení Regiony Ostrava Český hydrometeorologický ústav Hydrologie a vodní stavy Klimatologie Kvalita ovzduší Pobočka Ostrava K dispozici je 1. číslo „Zpravodaje“ roku 2026 s informacemi o počasí, teplotách, srážkách, hydrologické situaci a přehledu úrovně znečištění ovzduší v Moravskoslezském , Olomouckém a Zlínském kraji v měsíci lednu. V tomto vydání přináší jako zajímavost článek „Hydrologické modelování v sy..." [ref=e492] [cursor=pointer]:
+              - /url: https://www.chmi.cz/-/zpravodaj-chmu-ostrava-01-2026-1?p_l_back_url=%2F&p_l_back_url_title=%C3%9Avod
+              - generic [ref=e494]:
+                - img "Ilustrační obrázek zpravodaje" [ref=e497]
+                - generic [ref=e498]:
+                  - heading "Zpravodaj ČHMÚ Ostrava 01-2026" [level=3] [ref=e499]
+                  - generic [ref=e501]: 23.02.2026
+                  - generic [ref=e502]:
+                    - generic [ref=e503]: Pobočka
+                    - generic [ref=e504]: Statistiky a vyhodnocení
+                    - generic [ref=e505]: Regiony
+                    - generic [ref=e506]: Ostrava
+                    - generic [ref=e507]: Český hydrometeorologický ústav
+                    - generic [ref=e508]: Hydrologie a vodní stavy
+                    - generic [ref=e509]: Klimatologie
+                    - generic [ref=e510]: Kvalita ovzduší
+                    - generic [ref=e511]: Pobočka Ostrava
+                  - paragraph [ref=e512]: K dispozici je 1. číslo „Zpravodaje“ roku 2026 s informacemi o počasí, teplotách, srážkách, hydrologické situaci a přehledu úrovně znečištění ovzduší v Moravskoslezském , Olomouckém a Zlínském kraji v měsíci lednu. V tomto vydání přináší jako zajímavost článek „Hydrologické modelování v sy...
+            - link "ilustrační obrázek Minimální teploty v lednu 2026 na horách i v nižších polohách 16.02.2026 Statistiky a vyhodnocení Český hydrometeorologický ústav Klimatologie Úsek meteorologie a klimatologie Počasí a předpovědi Klimatologie Oddělení tiskové a informační V lednu 2026 byla nejnižší minimální teplota naměřena na stanici Kvilda-Perla, a to −30,6 °C. Nejnižší minimální teplota v nižších polohách byla naměřena na stanici Turnov, Sedmihorské mokřady, a to −25,2 °C. Nejteplejší noc měla minimální teplotu 6,4 °C, a to 16. 1. na stanici Hejnice." [ref=e513] [cursor=pointer]:
+              - /url: https://www.chmi.cz/-/o-chmu/aktuality/minimalni-teploty-v-lednu-2026-na-horach-i-v-nizsich-polohach?p_l_back_url=%2F&p_l_back_url_title=%C3%9Avod
+              - generic [ref=e515]:
+                - img "ilustrační obrázek" [ref=e518]
+                - generic [ref=e519]:
+                  - heading "Minimální teploty v lednu 2026 na horách i v nižších polohách" [level=3] [ref=e520]
+                  - generic [ref=e522]: 16.02.2026
+                  - generic [ref=e523]:
+                    - generic [ref=e524]: Statistiky a vyhodnocení
+                    - generic [ref=e525]: Český hydrometeorologický ústav
+                    - generic [ref=e526]: Klimatologie
+                    - generic [ref=e527]: Úsek meteorologie a klimatologie
+                    - generic [ref=e528]: Počasí a předpovědi
+                    - generic [ref=e529]: Klimatologie
+                    - generic [ref=e530]: Oddělení tiskové a informační
+                  - paragraph [ref=e531]: V lednu 2026 byla nejnižší minimální teplota naměřena na stanici Kvilda-Perla, a to −30,6 °C. Nejnižší minimální teplota v nižších polohách byla naměřena na stanici Turnov, Sedmihorské mokřady, a to −25,2 °C. Nejteplejší noc měla minimální teplotu 6,4 °C, a to 16. 1. na stanici Hejnice.
+          - navigation "StrÃ¡nkovÃ¡nÃ rozcestnÃku" [ref=e532]:
+            - generic [ref=e534]: 4 na stránku ▾
+            - group [ref=e535]:
+              - button "PrvnÃ strÃ¡nka" [disabled] [ref=e536]:
+                - generic "pagination.firstPage":
+                  - generic:
+                    - img
+                    - img
+              - 'button "PÅedchozÃ strÃ¡nka" [disabled] [ref=e537]':
+                - generic "pagination.prevPage":
+                  - generic:
+                    - img
+              - generic [ref=e538]:
+                - button "1" [ref=e539] [cursor=pointer]
+                - button "2" [ref=e540] [cursor=pointer]
+                - button "3" [ref=e541] [cursor=pointer]
+                - generic [ref=e542]: ...
+                - button "18" [ref=e543] [cursor=pointer]
+              - button "DalÅ¡Ã strÃ¡nka" [ref=e544] [cursor=pointer]:
+                - generic "pagination.nextPage":
+                  - generic:
+                    - img
+              - button "PoslednÃ strÃ¡nka" [ref=e545] [cursor=pointer]:
+                - generic "pagination.lastPage":
+                  - generic:
+                    - img
+                    - img
+            - generic "70" [ref=e546]: 70 položek
+        - generic [ref=e553]:
+          - generic [ref=e560]:
+            - heading "Výstrahy a rizika" [level=2] [ref=e561]
+            - heading "Aktuální výstrahy a přehled rizik na území ČR" [level=3] [ref=e562]
+          - generic [ref=e568]:
+            - link "Ilustrační obrázek Stavy a průtoky Aktuální stavy, průtoky a teploty vody na povrchových tocích" [ref=e569] [cursor=pointer]:
+              - /url: https://www.chmi.cz/voda/aktualni-stav-rek-povodnova-mapa
+              - generic [ref=e570]:
+                - img "Ilustrační obrázek" [ref=e572]
+                - heading "Stavy a průtoky" [level=6] [ref=e573]
+                - paragraph [ref=e574]: Aktuální stavy, průtoky a teploty vody na povrchových tocích
+                - img [ref=e576]
+            - link "Ilustrační obrázek Předpověď kvality ovzduší Modelová předpověď kvality ovzduší" [ref=e577] [cursor=pointer]:
+              - /url: https://www.chmi.cz/kvalita-ovzdusi/predpoved-kvality-ovzdusi-cr-a-kraje
+              - generic [ref=e578]:
+                - img "Ilustrační obrázek" [ref=e580]
+                - heading "Předpověď kvality ovzduší" [level=6] [ref=e581]
+                - paragraph [ref=e582]: Modelová předpověď kvality ovzduší
+                - img [ref=e584]
+            - link "Ilustrační obrázek Biometeorologická předpověď Předpověď biometeorologické zátěže" [ref=e585] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/bio-predpoved
+              - generic [ref=e586]:
+                - img "Ilustrační obrázek" [ref=e588]
+                - heading "Biometeorologická předpověď" [level=6] [ref=e589]
+                - paragraph [ref=e590]: Předpověď biometeorologické zátěže
+                - img [ref=e592]
+            - link "Ilustrační obrázek Klimatická změna Informace k probíhající změně klimatu" [ref=e593] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/klimaticka-zmena
+              - generic [ref=e594]:
+                - img "Ilustrační obrázek" [ref=e596]
+                - heading "Klimatická změna" [level=6] [ref=e597]
+                - paragraph [ref=e598]: Informace k probíhající změně klimatu
+                - img [ref=e600]
+            - link "Ilustrační obrázek Přívalové povodně Indikátor přívalových povodní - nasycení, rizikové srážky, riziko přívalové povodně a lokálního zatopení" [ref=e601] [cursor=pointer]:
+              - /url: https://www.chmi.cz/voda/riziko-privalove-povodne
+              - generic [ref=e602]:
+                - img "Ilustrační obrázek" [ref=e604]
+                - heading "Přívalové povodně" [level=6] [ref=e605]
+                - paragraph [ref=e606]: Indikátor přívalových povodní - nasycení, rizikové srážky, riziko přívalové povodně a lokálního zatopení
+                - img [ref=e608]
+            - link "Ilustrační obrázek Mapy kvality ovzduší Aktuální mapy kvality ovzduší z operativních dat" [ref=e609] [cursor=pointer]:
+              - /url: https://www.chmi.cz/namerena-data/data-z-mericich-stanic/aktualni-mapy-kvality-ovzdusi-cr
+              - generic [ref=e610]:
+                - img "Ilustrační obrázek" [ref=e612]
+                - heading "Mapy kvality ovzduší" [level=6] [ref=e613]
+                - paragraph [ref=e614]: Aktuální mapy kvality ovzduší z operativních dat
+                - img [ref=e616]
+            - link "Ilustrační obrázek Riziko přírodních požárů Předpověď rizika vzniku závažných požárů" [ref=e617] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/pozary
+              - generic [ref=e618]:
+                - img "Ilustrační obrázek" [ref=e620]
+                - heading "Riziko přírodních požárů" [level=6] [ref=e621]
+                - paragraph [ref=e622]: Předpověď rizika vzniku závažných požárů
+                - img [ref=e624]
+            - link "Ilustrační obrázek Výstrahy Aktuální vydané předpovědní výstražné informace" [ref=e625] [cursor=pointer]:
+              - /url: https://vystrahy-cr.chmi.cz/
+              - generic [ref=e626]:
+                - img "Ilustrační obrázek" [ref=e628]
+                - heading "Výstrahy" [level=6] [ref=e629]
+                - paragraph [ref=e630]: Aktuální vydané předpovědní výstražné informace
+                - generic [ref=e631]:
+                  - img [ref=e632]
+                  - img [ref=e633]
+          - generic [ref=e639]:
+            - link "Ilustrační obrázek Aktuální ozón a UV index" [ref=e640] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/aktualni-ozon-uv-index
+              - img "Ilustrační obrázek" [ref=e642]
+              - generic [ref=e643]: Aktuální ozón a UV index
+            - link "Ilustrační obrázek Pylový semafor" [ref=e644] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/pylovy-semafor
+              - img "Ilustrační obrázek" [ref=e646]
+              - generic [ref=e647]: Pylový semafor
+            - link "Ilustrační obrázek Předpověď aktivity klíšťat" [ref=e648] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/aktivita-klistat
+              - img "Ilustrační obrázek" [ref=e650]
+              - generic [ref=e651]: Předpověď aktivity klíšťat
+            - link "Ilustrační obrázek Předpověď aktivity komárů" [ref=e652] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/aktivita-komaru
+              - img "Ilustrační obrázek" [ref=e654]
+              - generic [ref=e655]: Předpověď aktivity komárů
+            - link "Ilustrační obrázek Tepelná zátěž lidského organismu" [ref=e656] [cursor=pointer]:
+              - /url: https://www.chmi.cz/predpoved-pocasi/rizika/tepelna-zatez-lidskeho-organismu
+              - img "Ilustrační obrázek" [ref=e658]
+              - generic [ref=e659]: Tepelná zátěž lidského organismu
+        - generic [ref=e669]:
+          - heading "Oblíbené informace" [level=2] [ref=e670]
+          - heading "Další oblíbené aplikace a informace" [level=3] [ref=e671]
+        - generic [ref=e677]:
+          - link "Ilustrační obrázek Předpověď teploty vzduchu Předpověď teploty a dalších prvků z modelu ALADIN na několik dní" [ref=e678] [cursor=pointer]:
+            - /url: https://www.chmi.cz/predpoved-pocasi/aladin
+            - generic [ref=e679]:
+              - img "Ilustrační obrázek" [ref=e681]
+              - heading "Předpověď teploty vzduchu" [level=6] [ref=e682]
+              - paragraph [ref=e683]: Předpověď teploty a dalších prvků z modelu ALADIN na několik dní
+              - img [ref=e685]
+          - link "Ilustrační obrázek Předpověď počasí pro obce Meteogramy modelu ALADIN pro konkrétní obce a další místa" [ref=e686] [cursor=pointer]:
+            - /url: https://www.chmi.cz/predpoved-pocasi/meteogramy-aladin/obce
+            - generic [ref=e687]:
+              - img "Ilustrační obrázek" [ref=e689]
+              - heading "Předpověď počasí pro obce" [level=6] [ref=e690]
+              - paragraph [ref=e691]: Meteogramy modelu ALADIN pro konkrétní obce a další místa
+              - img [ref=e693]
+          - link "Ilustrační obrázek Webové kamery Aktuální snímky z webových kamer ve správě ČHMÚ a dalších subjektů" [ref=e694] [cursor=pointer]:
+            - /url: https://www.chmi.cz/namerena-data/webkamery
+            - generic [ref=e695]:
+              - img "Ilustrační obrázek" [ref=e697]
+              - heading "Webové kamery" [level=6] [ref=e698]
+              - paragraph [ref=e699]: Aktuální snímky z webových kamer ve správě ČHMÚ a dalších subjektů
+              - img [ref=e701]
+          - link "Ilustrační obrázek Družicová data Aktuální snímky z meteorologických družic" [ref=e702] [cursor=pointer]:
+            - /url: https://www.chmi.cz/namerena-data/geostacionarni-druzice/sandwich-ir-bt
+            - generic [ref=e703]:
+              - img "Ilustrační obrázek" [ref=e705]
+              - heading "Družicová data" [level=6] [ref=e706]
+              - paragraph [ref=e707]: Aktuální snímky z meteorologických družic
+              - img [ref=e709]
+          - link "Ilustrační obrázek Aktuální teplota Aktuální teplota a další prvky z meteorologických stanic" [ref=e710] [cursor=pointer]:
+            - /url: https://www.chmi.cz/namerena-data/data-z-mericich-stanic/aktualni-teplota
+            - generic [ref=e711]:
+              - img "Ilustrační obrázek" [ref=e713]
+              - heading "Aktuální teplota" [level=6] [ref=e714]
+              - paragraph [ref=e715]: Aktuální teplota a další prvky z meteorologických stanic
+              - img [ref=e717]
+          - link "Ilustrační obrázek Nabídka zaměstnání Proč pracovat u nás?" [ref=e718] [cursor=pointer]:
+            - /url: https://www.chmi.cz/o-chmu/nabidka-zamestnani
+            - generic [ref=e719]:
+              - img "Ilustrační obrázek" [ref=e721]
+              - heading "Nabídka zaměstnání" [level=6] [ref=e722]
+              - paragraph [ref=e723]: Proč pracovat u nás?
+              - img [ref=e725]
+          - link "Ilustrační obrázek Pravděpodobnost růstu hub Aktuální hodnocení vláhových podmínek pro růst hub" [ref=e726] [cursor=pointer]:
+            - /url: https://www.chmi.cz/namerena-data/pravdepodobnost-rustu-hub
+            - generic [ref=e727]:
+              - img "Ilustrační obrázek" [ref=e729]
+              - heading "Pravděpodobnost růstu hub" [level=6] [ref=e730]
+              - paragraph [ref=e731]: Aktuální hodnocení vláhových podmínek pro růst hub
+              - img [ref=e733]
+          - link "Ilustrační obrázek Produkty a služby Nabízené odborné služby a další informace" [ref=e734] [cursor=pointer]:
+            - /url: https://www.chmi.cz/o-chmu/produkty-a-sluzby
+            - generic [ref=e735]:
+              - img "Ilustrační obrázek" [ref=e737]
+              - heading "Produkty a služby" [level=6] [ref=e738]
+              - paragraph [ref=e739]: Nabízené odborné služby a další informace
+              - img [ref=e741]
+        - img [ref=e747]
+        - generic [ref=e750]:
+          - img "Ilustrační obrázek" [ref=e753] [cursor=pointer]
+          - generic [ref=e754]:
+            - heading "Aplikace Počasí od ČHMÚ" [level=2] [ref=e755]
+            - paragraph [ref=e756]
+            - paragraph [ref=e757]:
+              - text: Mějte počasí neustále pod kontrolou. Stáhněte si naši aplikaci Počasí v
+              - link "Apple Store" [ref=e758] [cursor=pointer]:
+                - /url: https://apps.apple.com/cz/app/po%C4%8Das%C3%AD-%C4%8Dhm%C3%BA/id6737592469?l=cs
+              - text: nebo v
+              - link "Google Play" [ref=e759] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=cz.chmu.pocasi&hl=cs
+              - text: . V nastavení aplikace máte možnost zvolit verzi základní nebo rozšířenou, dříve červenou aplikaci.
+            - paragraph [ref=e760]: Nyní s novou funkcí k-appka, která predikuje množství srážek podle radaru a upozorňuje před silnými dešti až 30 minut dopředu.
+            - paragraph [ref=e761]
+    - contentinfo [ref=e764]:
+      - generic [ref=e765]:
+        - link "Logo" [ref=e769] [cursor=pointer]:
+          - /url: /uvod
+          - img "Logo" [ref=e770]
+        - generic [ref=e776]:
+          - generic [ref=e783]:
+            - heading "Adresa" [level=2] [ref=e784]:
+              - img [ref=e785]
+              - text: Adresa
+            - generic [ref=e787]:
+              - text: Na Šabatce 2050/17 (
+              - link "mapa" [ref=e788] [cursor=pointer]:
+                - /url: https://mapy.com/cs/zakladni?source=firm&id=407574&x=14.4065552&y=49.9882811&z=16
+              - text: )
+              - text: 143 06 Praha 4-Komořany
+            - generic [ref=e790]: "IČO: 00020699"
+            - link "Všeobecné obchodní podmínky" [ref=e793] [cursor=pointer]:
+              - /url: https://www.chmi.cz/documents/d/chmi.cz/vseobecne_obchodni_podminky?download=true
+          - generic [ref=e798]:
+            - generic [ref=e803]:
+              - heading "Kontakt" [level=2] [ref=e804]:
+                - img [ref=e805]
+                - text: Kontakt
+              - generic [ref=e807]:
+                - text: "Telefon: +420 244 032 222"
+                - text: "Ústředna: +420 244 031 111"
+                - text: "Email:"
+                - link "chmi@chmi.cz" [ref=e808] [cursor=pointer]:
+                  - /url: mailto:chmi@chmi.cz
+                - text: "Pro média:"
+                - link "info@chmi.cz" [ref=e809] [cursor=pointer]:
+                  - /url: mailto:info@chmi.cz
+                - text: "Datová schránka: e37djs6"
+              - heading "Podatelna" [level=2] [ref=e811]:
+                - img [ref=e812]
+                - text: Podatelna
+              - generic [ref=e814]: "po-pá: 7:00-14:00"
+            - generic [ref=e818]: This is editable text!
+          - generic "Site Pages" [ref=e831]:
+            - list [ref=e832]:
+              - listitem [ref=e833]:
+                - heading "Pracoviště" [level=2] [ref=e834]
+                - list [ref=e835]:
+                  - listitem [ref=e836]:
+                    - link "Praha" [ref=e837] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/praha
+                  - listitem [ref=e838]:
+                    - link "České Budějovice" [ref=e839] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/ceske-budejovice
+                  - listitem [ref=e840]:
+                    - link "Plzeň" [ref=e841] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/plzen
+                  - listitem [ref=e842]:
+                    - link "Ústí nad Labem" [ref=e843] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/usti-nad-labem
+                  - listitem [ref=e844]:
+                    - link "Hradec Králové" [ref=e845] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/hradec-kralove
+                  - listitem [ref=e846]:
+                    - link "Brno" [ref=e847] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/brno
+                  - listitem [ref=e848]:
+                    - link "Ostrava" [ref=e849] [cursor=pointer]:
+                      - /url: https://www.chmi.cz/o-chmu/kontakty/kontakty-na-pobocky/ostrava
+      - generic [ref=e851]:
+        - generic [ref=e853]: 2026 Český hydrometeorologický ústav
+        - generic [ref=e854]:
+          - link "X" [ref=e858] [cursor=pointer]:
+            - /url: https://x.com/CHMUCHMI
+            - img "X" [ref=e859]
+          - link "Youtube" [ref=e863] [cursor=pointer]:
+            - /url: https://www.youtube.com/@CHMU
+            - img "Youtube" [ref=e864]
+          - link "Facebook" [ref=e868] [cursor=pointer]:
+            - /url: https://www.facebook.com/chmi.cz/
+            - img "Facebook" [ref=e869]
+          - link "LinkedIn" [ref=e873] [cursor=pointer]:
+            - /url: https://cz.linkedin.com/company/cesky-hydrometeorologicky-ustav
+            - img "LinkedIn" [ref=e874]
+          - link "Instagram" [ref=e878] [cursor=pointer]:
+            - /url: https://www.instagram.com/chmicz/
+            - img "Instagram" [ref=e879]
+          - link "Google Play" [ref=e883] [cursor=pointer]:
+            - /url: https://play.google.com/store/apps/details?id=cz.chmu.pocasi
+            - img "Google Play" [ref=e884]
+          - link "App Store" [ref=e888] [cursor=pointer]:
+            - /url: https://apps.apple.com/cz/app/po%C4%8Das%C3%AD-%C4%8Dhm%C3%BA/id6737592469?l=cs
+            - img "App Store" [ref=e889]
+        - generic [ref=e890]:
+          - link "English" [ref=e896] [cursor=pointer]:
+            - /url: https://en.chmi.cz
+          - link "Creative Commons" [ref=e900] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by-nc-nd/3.0/cz/
+            - img "Creative Commons" [ref=e902]
+```
